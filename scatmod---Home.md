@@ -10,7 +10,7 @@ The model description page should contain a description of the model, links to t
 - Documentation
 
 ### R:
-- Install R package
+- [Install R package]()
 - [Available Functions](https://github.com/SvenGastauer/scatmod/wiki/R-functions-currently-available)
 - Documentation
 
