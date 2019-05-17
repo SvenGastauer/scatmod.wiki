@@ -11,7 +11,7 @@ The model description page should contain a description of the model, links to t
 
 ### R:
 - Install R package
-- Available Functions
+- [Available Functions](https://github.com/SvenGastauer/scatmod/wiki/R-functions-currently-available)
 - Documentation
 
 ### Benchmark Tests:
