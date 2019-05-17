@@ -15,4 +15,4 @@ Python* folder as well as *Markdown document* (*.md) file in the *docs* folder.
 Additional tests can be added.
 
 ### Benchmark models currently available:  
-[Analytical Solution for a fluid sphere](https://github.com/SvenGastauer/scatmod/blob/master/docs/benchmark_FluidSPhere/Benchmark%20Fluid%20Sphere.tex.md)
+[Analytical Solution for a fluid sphere](https://github.com/SvenGastauer/scatmod/blob/master/python/Benchmark%20Fluid%20Sphere.ipynb)
